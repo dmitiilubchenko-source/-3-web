@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini Ozon New</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #ffffff;
+}
+
+header {
+  background: rgb(57, 24, 243);
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+header h1 {
+  color: #ffffff;
+  font-size: 22px;
+}
+
+header input {
+  width: 300px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 10px;
+}
+
+.product {
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  margin-bottom: 18px;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.07);
+  transition: 0.2s;
+}
+
+.product:hover {
+  transform: scale(1.02);
+}
+
+.product img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+}
+
+.info {
+  padding: 15px;
+  flex: 1;
+}
+
+.info h2 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  color: #000000;
+  margin-bottom: 10px;
+}
+
+
+.buy {
+  background: #005BFF;
+  color: rgb(255, 255, 255);
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.buy:hover {
+  background: #d41d1d;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>OZON mini</h1>
+  <input type="text" placeholder="Поиск товаров...">
+</header>
+
+<div class="container">
+
+  <div class="product">
+    <img src="https://ir.ozone.ru/s3/multimedia-1-z/wc1000/7316093627.jpg">
+    <div class="info">
+      <h2>Брелок для водолея</h2>
+      <div class="price">20 ₽</div>
+      <button class="buy">Добавить в корзину</button>
+    </div>
+  </div>
+
+  <div class="product">
+    <img src="https://ir.ozone.ru/s3/multimedia-1-l/wc2500/8501542185.jpg">
+    <div class="info">
+      <h2>Трусы боксёры</h2>
+      <div class="price">550 ₽</div>
+      <button class="buy">Добавить в корзину</button>
+    </div>
+  </div>
+
+  <div class="product">
+    <img src="https://ir.ozone.ru/s3/multimedia-1-h/wc1000/9102057461.jpg">
+    <div class="info">
+      <h2>Машина на пульте управления</h2>
+      <div class="price">3 490 000 ₽</div>
+      <button class="buy">Добавить в корзину</button>
+    </div>
+  </div>
+
+  <div class="product">
+    <img src="https://ir.ozone.ru/s3/multimedia-1-h/wc1000/7359375329.jpg">
+    <div class="info">
+      <h2>Подгузники Loomy Baby SIMPLY размер 3, 6-10 кг, 62 шт</h2>
+      <div class="price">600 ₽</div>
+      <button class="buy">Добавить в корзину</button>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
